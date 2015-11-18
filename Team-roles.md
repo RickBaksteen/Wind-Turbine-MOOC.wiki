@@ -1,0 +1,9 @@
+- Producer: Raphael
+- Designer: Panagiotis 
+- Interaction designer: Panagiotis
+- Lead artist: Rick
+- Lead programmer: Ruoqing 
+- QA: Kangqi Li
+- Communications: Raphael
+- Studio designer: Ruoqing
+- Audio designer: Rick
