@@ -14,3 +14,6 @@ Week 4:
 
 Week 5:
 * [Midterm presentation](https://github.com/RickBaksteen/Wind-Turbine-MOOC/blob/master/Deliverables/Week%205%20-%20Midterm%20presentation/Midterm_Presentation.pptx?raw=true)
+
+Week 6:
+* [Beta release](https://github.com/RickBaksteen/Wind-Turbine-MOOC/blob/master/Deliverables/Week%206%20-%20Beta%20release/Turbine_MOOC_build_Beta.zip?raw=true)
