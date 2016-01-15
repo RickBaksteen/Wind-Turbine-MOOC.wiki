@@ -20,11 +20,7 @@ Week 6:
 
 Week 8:
 * [Game Design Report](https://github.com/RickBaksteen/Wind-Turbine-MOOC/blob/master/Deliverables/Week%208%20-%20Final%20reports%20and%20prototype/Game%20Design%20Report.pdf?raw=true)
-
 * [Technical Report](https://github.com/RickBaksteen/Wind-Turbine-MOOC/blob/master/Deliverables/Week%208%20-%20Final%20reports%20and%20prototype/Game%20Technical%20Report.pdf?raw=true)
-
 * [Test Report](https://github.com/RickBaksteen/Wind-Turbine-MOOC/blob/master/Deliverables/Week%208%20-%20Final%20reports%20and%20prototype/Test%20Report.pdf?raw=true)
-
 * [Download Final Prototype](https://github.com/RickBaksteen/Wind-Turbine-MOOC/blob/master/Deliverables/Week%208%20-%20Final%20reports%20and%20prototype/Turbine_MOOC_Final%20Game.zip?raw=true)
-
 * [Play Final Prototype online](https://dl.dropboxusercontent.com/u/21476389/Turbine_MOOC_Final%20Game/Turbine_MOOC_Final%20Game.html)
